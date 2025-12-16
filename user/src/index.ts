@@ -33,7 +33,7 @@ redisClient.connect().then(() => {
     process.exit(1);
 });
 
-const port = process.env.PORT;//|| 5000;
+const port = process.env.PORT || 5000;
 
 
 
